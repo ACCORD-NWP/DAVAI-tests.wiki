@@ -1,5 +1,3 @@
-Welcome to the DAVAI-tests wiki!
-
 Tests versions and reference experiments
 ----------------------------------------
 
