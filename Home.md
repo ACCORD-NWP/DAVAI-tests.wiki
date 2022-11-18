@@ -3,9 +3,13 @@ Tests versions and reference experiments
 
 To be used in `davai-prep_xp -v <davai_tests_version> [-r <ref_xpid>] ...`
 
+---
+
 ! BEWARE ! `DAVAI-env` version to be used:
 * for `DV48T1_op0.04` & `dev_DV48T1_op1`  : `master` == `1.0.8`
 * for `dev` and `dev_DV48T3` and later : `develop`
+
+---
 
 | _What to test_ | Basis of the dev | Nominal tests version | Reference XPID |
 |:-----------------|:-----------------|:----------------------|:---------------|
