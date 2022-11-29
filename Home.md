@@ -7,8 +7,11 @@ To be used in `davai-prep_xp -v <davai_tests_version> [-r <ref_xpid>] ...`
 
 ! BEWARE ! `DAVAI-env` version to be used:
 * for `DV48T1_op0.04` & `dev_DV48T1_op1`  : `1.0.8` (== `master`)
+
   => `cd ~/repositories/DAVAI-env; git checkout 1.0.8`
+
 * for `dev` and `dev_DV48T3` and later : `develop`
+
   => `cd ~/repositories/DAVAI-env; git checkout develop`
 
 ---
