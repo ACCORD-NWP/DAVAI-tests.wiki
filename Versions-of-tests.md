@@ -22,14 +22,3 @@ cf. https://github.com/ACCORD-NWP/DAVAI-env#installation
 | Branch on top of `CY48T1_op1.04` | `CY48T1_op1.04` | `DV48T1_op1.04` | `dv-0189-belenos@mary` |
 | _Dble branch_ `gco_CY48T1_op1` | `gco_CY48T1_op1` | `dev_DV48T1_op1` | `dv-0018-belenos@moureauxm` |
 | _Development on top of_ `48T1_op0.04` | `CY48T1_op0.04` | `DV48T1_op0.04-2` | `dv-0018-belenos@moureauxm` |
-
----
-
-DEPRECATED:
-* for `DV48T1_op0.04` & `dev_DV48T1_op1`  : `1.0.8` (== `master`)
-
-  => `cd ~/repositories/DAVAI-env; git checkout 1.0.8`
-
-* for `dev` and `dev_DV48T3` and later : `develop`
-
-  => `cd ~/repositories/DAVAI-env; git checkout develop`
