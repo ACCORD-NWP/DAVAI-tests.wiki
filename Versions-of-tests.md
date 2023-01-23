@@ -19,7 +19,7 @@ cf. https://github.com/ACCORD-NWP/DAVAI-env#installation
 |:-----------------|:-----------------|:----------------------|:---------------|
 | Merge branch CY49 | `CY48T3` | `DV48T3_to_49@DAVAI-env1.1.0` | `dv-0148-belenos@mary` |
 | Branch on top of `CY48T3_bf` | `CY48T3` | `DV48T3_bf@DAVAI-env1.1.0` | `dv-0148-belenos@mary` |
-| Branch on top of `CY48T1_op1.03` | `CY48T1_op1.03` | `DV48T1_op1@DAVAI-env1.1.0` | `dv-0163-belenos@mary` |
+| Branch on top of `CY48T1_op1.04` | `CY48T1_op1.04` | `DV48T1_op1.04` | `dv-0189-belenos@mary` |
 | _Dble branch_ `gco_CY48T1_op1` | `gco_CY48T1_op1` | `dev_DV48T1_op1` | `dv-0018-belenos@moureauxm` |
 | _Development on top of_ `48T1_op0.04` | `CY48T1_op0.04` | `DV48T1_op0.04-2` | `dv-0018-belenos@moureauxm` |
 
