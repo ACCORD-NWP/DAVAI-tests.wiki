@@ -1,4 +1,4 @@
 DAVAI-tests wiki
 ----------------
 
-* Versions of tests: 
+* [Versions of tests](DAVAI-tests-Wiki)
