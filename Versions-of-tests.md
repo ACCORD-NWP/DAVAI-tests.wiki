@@ -7,7 +7,7 @@ To be used in `davai-new_xp -v <davai_tests_version> ...`
 
 | _What to test_ | Basis of the dev | Nominal tests version | Reference XPID |
 |:-----------------|:-----------------|:----------------------|:---------------|
-| Merge branch CY49 | `CY48T3` | `DV48T3_to_49@DAVAI-env1.1.0` | `dv-0148-belenos@mary` |
+| Merge branch CY49 | `CY48T3` | `DV48T3_to_49` | `dv-0148-belenos@mary` |
 | Branch on top of `CY48T3_bf` | `CY48T3` | `DV48T3_bf@DAVAI-env1.1.0` | `dv-0148-belenos@mary` |
 | Branch on top of `CY48T1_op1.04` | `CY48T1_op1.04` | `DV48T1_op1.04` | `dv-0189-belenos@mary` |
 | _Dble branch_ `gco_CY48T1_op1` | `gco_CY48T1_op1` | `DV48T1_op1@DAVAI-env1.1.0` | `dv-0189-belenos@mary` |
