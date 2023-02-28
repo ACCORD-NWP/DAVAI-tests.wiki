@@ -18,6 +18,6 @@ NOTE: the new recommended version of `DAVAI-env` is `1.1.0`.
 To use it:
 * on _belenos_:
   - `module use ~mary/public/modulefiles`
-  - `module load davai/1.1.0`
+  - `module load davai`
 
 cf. https://github.com/ACCORD-NWP/DAVAI-env#installation
