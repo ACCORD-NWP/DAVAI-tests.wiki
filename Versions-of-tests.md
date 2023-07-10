@@ -11,7 +11,7 @@ Reminder: `davai-new_xp <IAL branch to be tested> -v <DAVAI-tests version>`
 | Branch on top of `CY49T0_bf.01` | `CY49T0_bf.01` | `DV49T0_bf` |
 | Integration branch for `CY49T1` | `CY49T0_to_T1` | `DV49T0_to_T1` |
 | Branch on top of `CY48T3_bf` | `CY48T3` | `DV48T3_bf` |
-| Branch on top of `CY48T1_op1.08` | `CY48T1_op1.08` | `DV48T1_op1.08` |
+| Branch on top of `CY48T1_op1.09` | `CY48T1_op1.09` | `DV48T1_op1.09` |
 
 The reference XP for each version is registered in the config file.
 
