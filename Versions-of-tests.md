@@ -9,7 +9,7 @@ Reminder: `davai-new_xp <IAL branch to be tested> -v <DAVAI-tests version>`
 |:-----------------|:-----------------|:---------------------|
 | Contributions to `CY49T1` | `CY49T0` | `DV49T0` |
 | Contributions to `CY49T1` (running tests at ECMWF) | `CY49T0_bf.00` | `DV49T0_bf.00` |
-| Branch on top of `CY49T0_to_T1.05` | `CY49T0_to_T1.05` | `DV49T0_to_T1.05` |
+| Branch on top of `CY49T0_to_T1.07` | `CY49T0_to_T1.07` | `DV49T0_to_T1.07` |
 ||||
 | Branch on top of `CY49T0_bf.01` | `CY49T0_bf.01` | `DV49T0_bf.01` |
 | Branch on top of `CY49T0_bf.02` | `CY49T0_bf.02` | `DV49T0_bf.02` |
