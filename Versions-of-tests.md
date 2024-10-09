@@ -8,7 +8,7 @@ Reminder: `davai-new_xp <IAL branch to be tested> -v <DAVAI-tests version>`
 | _What to test_ | Basis of the dev | Nominal tests version |
 |:-----------------|:-----------------|:---------------------|
 | Branch on top of `CY49T2` | `CY49T2` | `DV49T2` |
-| Branch on top of `CY49T1_op0.02` | `CY49T1_op0.02` | `DV49T1_op0.02-2` |
+| Branch on top of `CY49T1_op0.02` | `CY49T1_op0.02` | `DV49T1_op0.02-3` |
 | Branch on top of `CY49T1` | `CY49T1` | `DV49T1` |
 ||||
 | Branch on top of `CY49T0_bf.02` | `CY49T0_bf.02` | `DV49T0_bf.02` |
