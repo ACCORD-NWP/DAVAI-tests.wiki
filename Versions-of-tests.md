@@ -7,7 +7,9 @@ Reminder: `davai-new_xp <IAL branch to be tested> -v <DAVAI-tests version>`
 
 | _What to test_ | Basis of the dev | Nominal tests version |
 |:-----------------|:-----------------|:---------------------|
-| Branch on top of `CY50` | `CY50` | `DV50` !! **Requires `module load davai/develop`** !! | 
+| Branch on top of `CY50` | `CY50` | `DV50`  | 
+| | | ! **Requires `module load davai/develop`** ! |
+| | | ! **On ECMWF Atos, also _temporarily_ requires `export GMKFILE=OMPIIFCI2302DP.AA` in your `.bash_profile`** ! |
 | `CY50` construction branch | `CY49T2_R1.xx` | `DV50_dev` |
 | Branch on top of `CY49T2` | `CY49T2` | `DV49T2` |
 | Branch on top of `CY49T1_op0.02` | `CY49T1_op0.02` | `DV49T1_op0.02-4` |
