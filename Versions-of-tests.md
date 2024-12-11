@@ -10,7 +10,7 @@ Reminder: `davai-new_xp <IAL branch to be tested> -v <DAVAI-tests version>`
 | Branch on top of `CY50` | `CY50` | `DV50`  | 
 | | | ! **Requires `module load davai/1.1.11`** ! |
 | Branch on top of `CY49T2` | `CY49T2` | `DV49T2` |
-| Branch on top of `CY49T1_op0.03` | `CY49T1_op0.03` | `DV49T1_op0.03-i23` (compile: intel 2023)<BR>`DV49T1_op0.03` |
+| Branch on top of `CY49T1_op0.03` | `CY49T1_op0.03` | `DV49T1_op0.03-i23` (intel 2023 compilation)<BR>`DV49T1_op0.03` |
 | Branch on top of `CY49T1_op0.02` | `CY49T1_op0.02` | `DV49T1_op0.02-4` |
 | Branch on top of `CY49T1` | `CY49T1` | `DV49T1` |
 ||||
