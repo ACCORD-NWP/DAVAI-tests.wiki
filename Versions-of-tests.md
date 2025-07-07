@@ -34,6 +34,8 @@ For `module` to find `davai`:
 
 cf. https://github.com/ACCORD-NWP/DAVAI-env#installation
 
+---
+
 For gmkpack.6.9.12 at Météo-France:
 Check the current default version:
 ```
