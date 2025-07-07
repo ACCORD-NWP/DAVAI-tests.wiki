@@ -9,7 +9,8 @@ Reminder: `davai-new_xp <IAL branch to be tested> -v <DAVAI-tests version>`
 |:---------------|:-----------------|:------------------------------------|:---------------------------------|
 | Branch on top of `CY50` | `CY50` | `DV50` | `module load davai/1.1.11` |
 | Branch on top of `CY49T2` | `CY49T2` | `DV49T2` | `module load davai/1.1.10` |
-| Branch on top of `CY49T1_op1.05` | `CY49T1_op1.05` | `DV49T1_op1.05` (Needs gmkpack.6.9.12 for PGD) | `module load davai/1.1.11` |
+| Branch on top of `CY49T1_op1.06` | `CY49T1_op1.06` | `DV49T1_op1.06` (Needs gmkpack.6.9.12: see below) | `module load davai/1.1.11` |
+| Branch on top of `CY49T1_op1.05` | `CY49T1_op1.05` | `DV49T1_op1.05` (Needs gmkpack.6.9.12: see below) | `module load davai/1.1.11` |
 | Branch on top of `CY49T1_op1.03` | `CY49T1_op1.03` | `DV49T1_op1.03` (Intel 2018 compilation) | `module load davai/1.1.11` |
 | Branch on top of `CY49T1_op0.03` | `CY49T1_op0.03` | `DV49T1_op0.03-i23` (Intel 2023 compilation) | `module load davai/1.1.11` |
 | Branch on top of `CY49T1_op0.03` | `CY49T1_op0.03` | `DV49T1_op0.03` (Intel 2018 compilation) | `module load davai/1.1.10` |
@@ -32,3 +33,15 @@ For `module` to find `davai`:
   - `module use ~acrd/public/modulefiles`
 
 cf. https://github.com/ACCORD-NWP/DAVAI-env#installation
+
+For gmkpack.6.9.12 at Météo-France:
+Check the current default version:
+```
+ll ~khatib/public/bin/gmkpack
+lrwxrwxrwx 1 khatib mrpm 14 Nov 14  2024 /home/gmap/mrpm/khatib/public/bin/gmkpack -> gmkpack.6.9.11/
+```
+You can force gmkpack.6.9.12 by the following in you .bash_profile:
+```
+GMKROOT=~khatib/public/bin/gmkpack.6.9.12
+```
+...temporarily, until 6.9.12 becomes the default!
