@@ -23,6 +23,7 @@ Reminder: `davai-new_xp <IAL branch to be tested> -v <DAVAI-tests version>`
 | Branch on top of `CY49T0_bf.02` | `CY49T0_bf.02` | `DV49T0_bf.02` | `module load davai/1.1.10` |
 ||||
 | Branch on top of `CY48T3_bf.02` | `CY48T3_bf.02` | `DV48T3_bf.02-1` | `module load davai/1.1.10` |
+| Branch on top of `CY48T1_op1.24` | `CY48T1_op1.24` | `DV48T1_op1.24` | `module load davai/1.1.10` |
 | Branch on top of `CY48T1_op1.16` | `CY48T1_op1.16` | `DV48T1_op1.16` | `module load davai/1.1.10` |
 
 The reference XP for each version is registered in the config file.
