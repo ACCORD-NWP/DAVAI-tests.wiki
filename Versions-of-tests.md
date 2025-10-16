@@ -5,7 +5,7 @@ Reminder: `davai-new_xp <IAL branch to be tested> -v <DAVAI-tests version>`
 
 ---
 
-**From CY5T1 onwards, switch to v2 of DAVAI, unified repository (DAVAI-env and DAVAI-tests) : all information to be found on https://github.com/ACCORD-NWP/DAVAI**
+**From CY50T1 onwards, switch to v2 of DAVAI, unified repository (DAVAI-env and DAVAI-tests) : all information to be found on https://github.com/ACCORD-NWP/DAVAI**
 
 ---
 
